@@ -30,6 +30,10 @@ Reprise du modèle, éprouvée dans le projet `claudia`.
 - **Hook Stop avec un seul renvoi au travail.** `pnpm check` ne dépend pas de l'IA,
   et une erreur persistante est signalée à Paul au lieu de la faire tourner en
   boucle.
+- **Un hook demande l'accord de Paul avant de pousser un test changé ou supprimé.**
+  Des tests affaiblis restent verts : ni le hook Stop ni GitHub ne le voient. Il
+  compare les fichiers au moment du push, car l'IA peut les modifier de plusieurs
+  façons. Ajouter un test ne demande rien.
 - **Un relecteur qui ne peut que lire.** Il part de la fiche et voit ce que les tests
   ne voient pas : test affaibli, code en trop.
 - **GitHub refait les contrôles, et `main` les exige.** Zéro approbation requise :
