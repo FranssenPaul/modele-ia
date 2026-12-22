@@ -1,7 +1,7 @@
 # Modèle de projet codé par l'IA
 
 Paul pilote, l'IA écrit le code. Ce modèle contient les consignes, `/coder`, le
-relecteur, le hook et le contrôle GitHub. Il est fait pour une page web en
+relecteur, deux hooks et le contrôle GitHub. Il est fait pour une page web en
 TypeScript.
 
 ## Démarrer un projet
@@ -34,4 +34,5 @@ TypeScript.
 2. `/clear`, puis `/coder 001`. Accepter ou corriger le plan.
 3. Essayer la page, puis fusionner. `/clear` avant la fiche suivante.
 
-La première fiche remplace l'exemple « Bonjour Paul ! ».
+La première fiche remplace l'exemple « Bonjour Paul ! » : le hook demandera donc
+l'accord de supprimer ses tests.
