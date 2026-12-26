@@ -78,13 +78,20 @@ Deux règles vont avec :
 
 Le profil se remesure quand la machine change ou qu'une durée double.
 
-### 6. Des mesures par fiche
+### 6. Des mesures après coup, pas à chaque fiche
 
-Sans chiffres, la structure ne peut pas s'adapter. Trois suffisent, écrits dans la pull request :
+Sans chiffres, la structure ne peut pas s'adapter. Mais les relever à chaque fiche coûte plus
+qu'il ne rapporte.
 
-- la durée de la session ;
-- le nombre de passages de contrôle ;
-- le nombre de fois où la conversation a été résumée.
+- Paul voit déjà la durée d'une session, et le résumé d'une conversation s'affiche dans le
+  terminal.
+- L'IA ne peut pas compter seule ce qu'elle a lancé : après un résumé, elle l'a oublié.
+- Le journal de la session garde tout : sa durée, les contrôles lancés, les résumés. Son format
+  est interne à Claude Code et peut changer avec lui. Il se lit une fois, pendant une analyse, et non
+  par un script à entretenir dans chaque projet.
+
+Quand une session paraît longue, ou après la première fiche qui suit un changement de règle, une
+analyse compare ses chiffres à ceux d'une session de référence.
 
 ### 7. Une boucle d'adaptation
 
@@ -108,5 +115,5 @@ Chaque ligne de la dernière colonne demande une fiche. Raccourcir ce tableau à
 | 3. Deux vitesses | Tests avant le code, `pnpm check`, contrôle GitHub, relecteur | La règle de la minute, la commande à part, la relance unique |
 | 4. Garde-fous | Deux hooks, `main` protégée, fusion par Paul | L'essai de chaque garde-fou dans le mode de permission utilisé |
 | 5. Profil de la machine | Rien | Le profil, la règle du double, la règle du cache à part |
-| 6. Mesures par fiche | Rien | Les trois chiffres, écrits par `/coder` |
+| 6. Mesures après coup | Le journal de chaque session, sur le PC | Rien : une analyse le lit quand il le faut |
 | 7. Adaptation | `claudia` comme terrain d'essai | Les signaux, et le retour vers les projets existants |
