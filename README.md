@@ -4,6 +4,8 @@ Paul pilote, l'IA écrit le code. Ce modèle contient les consignes, `/coder`, l
 relecteur, deux hooks et le contrôle GitHub. Il est fait pour une page web en
 TypeScript.
 
+Pourquoi il est fait ainsi, et ce qui reste à y mettre : [`docs/methode.md`](docs/methode.md).
+
 ## Démarrer un projet
 
 1. Sur GitHub : **Use this template**, puis **Create a new repository**.
